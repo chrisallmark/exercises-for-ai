@@ -6,7 +6,7 @@ This is a Next.js 16, React 19, and TypeScript app for interactive solutions to 
 
 ## Build, Test, and Development Commands
 
-Use pnpm; the repo pins `pnpm@10.33.4`.
+Use pnpm; the repo pins `pnpm@12.26.0`.
 
 - `pnpm install`: install dependencies.
 - `pnpm dev`: start the local Next.js development server.
