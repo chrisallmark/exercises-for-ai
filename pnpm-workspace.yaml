@@ -11,7 +11,14 @@ packages:
 overrides:
   "@actions/http-client>undici": 6.29.2
   "@typescript-eslint/typescript-estree>minimatch": 11.0.11
+  "glob@>=9 <14.0.6": 14.0.6
+  "js-yaml@>=3 <3.15.2": 3.15.2
+  "js-yaml@>=4 <4.3.2": 4.3.2
   "minimatch@3>brace-expansion": 1.1.22
+  "minimatch@>=7 <11.0.8": 11.0.11
+  "undici@>=7 <7.30.1": 7.30.1
+  "ws@>=8 <8.23.0": 8.23.0
+  "zod@>=4 <4.6.6": 4.6.6
 peerDependencyRules:
   allowedVersions:
     "@emnapi/core": "1.10"
