@@ -26,10 +26,14 @@ Next.js 16 · React 19 · TypeScript · Semantic UI React · styled-components
 
 ## Running Locally
 
+Use Node.js 26.13 or later within the 26.x line to match the release workflow, and pnpm 12.26.0 as pinned in `package.json`.
+
 ```bash
 pnpm install
 pnpm dev
 ```
+
+Open [http://localhost:3000](http://localhost:3000). Run `pnpm test` for Jest or `pnpm lint` for ESLint.
 
 Exercises 48 (weather) and 50 (movie recommendations) require API keys. Create a `.env.local`:
 

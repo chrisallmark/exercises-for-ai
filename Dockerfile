@@ -1,18 +1,19 @@
-FROM node:22-slim AS deps
+FROM node:26-alpine AS build-base
+RUN apk add --no-cache libc6-compat
+RUN npm install --global pnpm@12.26.0
 WORKDIR /app
-RUN corepack enable
+
+FROM build-base AS deps
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile --ignore-scripts
 
-FROM node:22-slim AS builder
-WORKDIR /app
-RUN corepack enable
+FROM build-base AS builder
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 ENV NEXT_TELEMETRY_DISABLED=1
 RUN pnpm build
 
-FROM node:22-slim AS runner
+FROM node:26-alpine AS runner
 WORKDIR /app
 ENV NODE_ENV=production \
     NEXT_TELEMETRY_DISABLED=1 \
