@@ -1,3 +1,9 @@
+## [1.1.2](https://github.com/chrisallmark/exercises-for-ai/compare/v1.1.1...v1.1.2) (2026-12-08)
+
+### Bug Fixes
+
+* update dockerfile ([8a83b0a](https://github.com/chrisallmark/exercises-for-ai/commit/8a83b0a0e250fbfb5e27225c7004052db674de66))
+
 ## [1.1.1](https://github.com/chrisallmark/exercises-for-ai/compare/v1.1.0...v1.1.1) (2026-07-29)
 
 ## [1.1.0](https://github.com/chrisallmark/exercises-for-ai/compare/v1.0.5...v1.1.0) (2026-06-05)
