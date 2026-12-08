@@ -1,3 +1,9 @@
+## [1.1.4](https://github.com/chrisallmark/exercises-for-ai/compare/v1.1.3...v1.1.4) (2026-12-08)
+
+### Bug Fixes
+
+* address vulnerabilities ([59039f1](https://github.com/chrisallmark/exercises-for-ai/commit/59039f1046370aec2e80d4a397fd8cef1b347842))
+
 ## [1.1.3](https://github.com/chrisallmark/exercises-for-ai/compare/v1.1.2...v1.1.3) (2026-12-08)
 
 ### Bug Fixes
